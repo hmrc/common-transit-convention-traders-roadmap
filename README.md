@@ -37,6 +37,22 @@ bundle exec middleman serve
 ```
 The local URL and port where the files can be previewed will be output, this is normally http://localhost:4567.
 
+## Testing
+
+Prior to running unit tests, please ensure that you have Ruby, Bundler and NodeJs installed locally to generate static files. Missing dependencies may cause the unit test suite to fail, even though the tests pass in Jenkins.
+
+The required dependencies are:
+
+Ruby 3.2.0
+Bundler 2.4.1
+Node.js (18.20.5 is configured in Jenkins at the time of writing)
+Ruby can be installed using a version manager such as rbenv.
+
+Once the dependencies are installed, run:
+
+bundle install to install the required Ruby gems.
+sbt test to execute the unit test suite.
+
 ## Building
 
 Create a [build job](https://github.com/hmrc/build-jobs) like:
